@@ -1,0 +1,315 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Authenticated user profile and assistant preferences isolated strictly to the owning user.",
+      "type": "object",
+      "properties": {
+        "uid": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Firebase Auth UID of the user."
+        },
+        "displayName": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 120,
+          "description": "User display name."
+        },
+        "email": {
+          "type": "string",
+          "format": "email",
+          "minLength": 0,
+          "maxLength": 254,
+          "description": "User email address (PII, owner-only read/write)."
+        },
+        "photoURL": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 500,
+          "description": "Profile avatar URL."
+        },
+        "theme": {
+          "type": "string",
+          "enum": ["dark", "light"],
+          "description": "Preferred color theme."
+        },
+        "language": {
+          "type": "string",
+          "enum": ["en", "hi"],
+          "description": "Preferred assistant language (English or Hindi)."
+        },
+        "voiceEnabled": {
+          "type": "boolean",
+          "description": "Whether voice input and TTS controls are enabled."
+        },
+        "voiceRate": {
+          "type": "number",
+          "description": "Speech synthesis playback rate between 0.5 and 2.0."
+        },
+        "autoSpeak": {
+          "type": "boolean",
+          "description": "Automatically speak assistant responses."
+        },
+        "defaultMode": {
+          "type": "string",
+          "enum": ["general", "math", "science", "coding", "education", "writing"],
+          "description": "Default problem solver mode for new conversations."
+        },
+        "showSuggestedPrompts": {
+          "type": "boolean",
+          "description": "Show suggested prompt cards on empty chat screen."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when profile was created."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp when profile was last updated."
+        }
+      },
+      "required": [
+        "uid",
+        "displayName",
+        "email",
+        "photoURL",
+        "theme",
+        "language",
+        "voiceEnabled",
+        "voiceRate",
+        "autoSpeak",
+        "defaultMode",
+        "showSuggestedPrompts",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Conversation": {
+      "title": "Conversation",
+      "description": "Chat conversation header owned by a single user.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Unique conversation document identifier."
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Owning user UID."
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "Conversation title."
+        },
+        "mode": {
+          "type": "string",
+          "enum": ["general", "math", "science", "coding", "education", "writing"],
+          "description": "Specialized AI solver mode."
+        },
+        "language": {
+          "type": "string",
+          "enum": ["en", "hi"],
+          "description": "Conversation language."
+        },
+        "messageCount": {
+          "type": "integer",
+          "description": "Total number of persisted messages in this conversation."
+        },
+        "lastMessagePreview": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 240,
+          "description": "Short preview snippet of the latest message."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last modification."
+        }
+      },
+      "required": [
+        "id",
+        "ownerId",
+        "title",
+        "mode",
+        "language",
+        "messageCount",
+        "lastMessagePreview",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "Message": {
+      "title": "Message",
+      "description": "Single chat turn inside a conversation subcollection.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Unique message identifier."
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Owning user UID."
+        },
+        "conversationId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Parent conversation identifier."
+        },
+        "role": {
+          "type": "string",
+          "enum": ["user", "assistant"],
+          "description": "Sender role."
+        },
+        "content": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 60000,
+          "description": "Markdown message body."
+        },
+        "attachmentName": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 200,
+          "description": "Original filename if an attachment was sent (metadata only)."
+        },
+        "attachmentMimeType": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 100,
+          "description": "MIME type of the attachment if present."
+        },
+        "mode": {
+          "type": "string",
+          "enum": ["general", "math", "science", "coding", "education", "writing"],
+          "description": "Solver mode used for this message."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of message creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last message update."
+        }
+      },
+      "required": [
+        "id",
+        "ownerId",
+        "conversationId",
+        "role",
+        "content",
+        "attachmentName",
+        "attachmentMimeType",
+        "mode",
+        "createdAt",
+        "updatedAt"
+      ]
+    },
+    "SvgProject": {
+      "title": "SvgProject",
+      "description": "Saved editable layered SVG graphic owned by a single user.",
+      "type": "object",
+      "properties": {
+        "id": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Unique project identifier."
+        },
+        "ownerId": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 128,
+          "pattern": "^[a-zA-Z0-9_\\-]+$",
+          "description": "Owning user UID."
+        },
+        "title": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120,
+          "description": "Project title."
+        },
+        "prompt": {
+          "type": "string",
+          "minLength": 0,
+          "maxLength": 1000,
+          "description": "Prompt used to generate the layered SVG."
+        },
+        "svgContent": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 120000,
+          "description": "Sanitized SVG XML markup."
+        },
+        "createdAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of creation."
+        },
+        "updatedAt": {
+          "type": "string",
+          "format": "date-time",
+          "description": "Server timestamp of last edit."
+        }
+      },
+      "required": [
+        "id",
+        "ownerId",
+        "title",
+        "prompt",
+        "svgContent",
+        "createdAt",
+        "updatedAt"
+      ]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "UserProfile" },
+      "description": "Private user profile and assistant preferences; accessible only to the owning authenticated user."
+    },
+    "/users/{userId}/conversations/{conversationId}": {
+      "schema": { "$ref": "Conversation" },
+      "description": "User-owned conversation headers sorted by updatedAt."
+    },
+    "/users/{userId}/conversations/{conversationId}/messages/{messageId}": {
+      "schema": { "$ref": "Message" },
+      "description": "Individual messages stored as a subcollection under each conversation."
+    },
+    "/users/{userId}/svgProjects/{projectId}": {
+      "schema": { "$ref": "SvgProject" },
+      "description": "User-owned editable layered SVG graphics."
+    }
+  }
+}

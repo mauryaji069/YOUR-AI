@@ -1,0 +1,522 @@
+@import "tailwindcss";
+@custom-variant dark (&:where(.dark, .dark *));
+
+@theme {
+  --font-display: "Alata", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-sans: "Instrument Sans", "Noto Sans Devanagari", system-ui, -apple-system, sans-serif;
+  --font-mono: "Red Hat Mono", ui-monospace, SFMono-Regular, monospace;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    scroll-behavior: smooth;
+    background-color: #faf8ff;
+    color: #0f172a;
+  }
+
+  html.dark {
+    background-color: #080d1a;
+    color: #eef2ff;
+  }
+
+  h1, h2, h3, h4, .font-display {
+    font-family: var(--font-display);
+  }
+
+  button, [role="button"], select, a {
+    cursor: pointer;
+  }
+
+  /* Custom subtle scrollbars */
+  ::-webkit-scrollbar {
+    width: 6px;
+    height: 6px;
+  }
+  ::-webkit-scrollbar-track {
+    background: transparent;
+  }
+  ::-webkit-scrollbar-thumb {
+    background: rgba(0, 74, 198, 0.18);
+    border-radius: 9999px;
+  }
+  ::-webkit-scrollbar-thumb:hover {
+    background: rgba(0, 74, 198, 0.34);
+  }
+  .dark ::-webkit-scrollbar-thumb {
+    background: rgba(148, 163, 184, 0.25);
+  }
+  .dark ::-webkit-scrollbar-thumb:hover {
+    background: rgba(148, 163, 184, 0.42);
+  }
+}
+
+/* Cloud ambient backdrops */
+.cloud-canvas-bg {
+  background-color: #faf8ff;
+  background-image:
+    radial-gradient(ellipse 70% 45% at 50% -10%, rgba(191, 219, 254, 0.48), transparent 72%),
+    radial-gradient(ellipse 48% 36% at 88% 12%, rgba(221, 214, 254, 0.38), transparent 70%),
+    radial-gradient(ellipse 45% 32% at 10% 85%, rgba(219, 234, 254, 0.35), transparent 68%);
+}
+.dark .cloud-canvas-bg {
+  background-color: #080d1a;
+  background-image:
+    radial-gradient(ellipse 68% 42% at 50% -12%, rgba(37, 99, 235, 0.18), transparent 72%),
+    radial-gradient(ellipse 45% 36% at 90% 10%, rgba(99, 102, 241, 0.12), transparent 68%),
+    radial-gradient(ellipse 42% 30% at 8% 88%, rgba(14, 165, 233, 0.08), transparent 70%);
+}
+
+/* Elevated cloud card shadow */
+.cloud-card {
+  box-shadow: 0 4px 20px -4px rgba(0, 74, 198, 0.06), 0 1px 3px rgba(15, 23, 42, 0.04);
+}
+.dark .cloud-card {
+  box-shadow: 0 4px 24px -4px rgba(0, 0, 0, 0.35), 0 1px 2px rgba(0, 0, 0, 0.25);
+}
+
+/* Smooth reduced motion respect */
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
+
+@keyframes subtle-rise {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.animate-rise {
+  animation: subtle-rise 220ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Live AI thinking dots */
+@keyframes pulse-dot {
+  0%, 80%, 100% {
+    opacity: 0.3;
+    transform: translateY(0) scale(0.92);
+  }
+  40% {
+    opacity: 1;
+    transform: translateY(-2.5px) scale(1.08);
+  }
+}
+
+.typing-dot {
+  animation: pulse-dot 1.25s ease-in-out infinite;
+}
+.typing-dot:nth-child(2) {
+  animation-delay: 0.16s;
+}
+.typing-dot:nth-child(3) {
+  animation-delay: 0.32s;
+}
+
+/* Streaming text cursor */
+@keyframes cursor-blink {
+  0%, 49% { opacity: 1; }
+  50%, 100% { opacity: 0.18; }
+}
+
+.streaming-cursor::after {
+  content: "";
+  display: inline-block;
+  width: 0.45em;
+  height: 1.05em;
+  margin-left: 0.18em;
+  vertical-align: -0.18em;
+  border-radius: 2px;
+  background-color: #004ac6;
+  animation: cursor-blink 0.9s ease-in-out infinite;
+}
+.dark .streaming-cursor::after {
+  background-color: #60a5fa;
+}
+
+/* Base smart-formatted Markdown typography inside assistant messages */
+.markdown-body {
+  font-size: 0.9375rem;
+  line-height: 1.72;
+  overflow-wrap: anywhere;
+  color: inherit;
+}
+.markdown-body p {
+  margin-top: 0;
+  margin-bottom: 0.85em;
+}
+.markdown-body p:last-child {
+  margin-bottom: 0;
+}
+.markdown-body h1,
+.markdown-body h2,
+.markdown-body h3,
+.markdown-body h4 {
+  font-family: var(--font-display);
+  font-weight: 400;
+  letter-spacing: -0.01em;
+  line-height: 1.32;
+  margin-top: 1.25em;
+  margin-bottom: 0.5em;
+  color: #0f172a;
+}
+.dark .markdown-body h1,
+.dark .markdown-body h2,
+.dark .markdown-body h3,
+.dark .markdown-body h4 {
+  color: #f8fafc;
+}
+.markdown-body h1:first-child,
+.markdown-body h2:first-child,
+.markdown-body h3:first-child {
+  margin-top: 0.15em;
+}
+.markdown-body h1 { font-size: 1.38rem; }
+.markdown-body h2 { font-size: 1.18rem; }
+.markdown-body h3 { font-size: 1.04rem; }
+.markdown-body ul,
+.markdown-body ol {
+  margin-top: 0.35em;
+  margin-bottom: 0.9em;
+  padding-left: 1.45em;
+}
+.markdown-body ul { list-style-type: disc; }
+.markdown-body ol { list-style-type: decimal; }
+.markdown-body li {
+  margin-bottom: 0.36em;
+}
+.markdown-body li::marker {
+  color: #004ac6;
+}
+.dark .markdown-body li::marker {
+  color: #60a5fa;
+}
+.markdown-body blockquote {
+  margin: 0.9em 0;
+  padding: 0.65em 1em;
+  border-radius: 0.75rem;
+  background: #f0f5ff;
+  border: 1px solid #d6e4ff;
+  color: #1e3a8a;
+}
+.dark .markdown-body blockquote {
+  background: rgba(37, 99, 235, 0.12);
+  border-color: rgba(96, 165, 250, 0.25);
+  color: #dbeafe;
+}
+.markdown-body hr {
+  margin: 1.25em 0;
+  border: 0;
+  border-top: 1px solid rgba(148, 163, 184, 0.26);
+}
+.markdown-body table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 0.95em 0;
+  font-size: 0.875rem;
+  font-variant-numeric: tabular-nums;
+}
+.markdown-body th,
+.markdown-body td {
+  padding: 0.6rem 0.8rem;
+  border: 1px solid rgba(148, 163, 184, 0.25);
+  text-align: left;
+}
+.markdown-body th {
+  font-weight: 600;
+  background: #eef4ff;
+  color: #0f172a;
+}
+.dark .markdown-body th {
+  background: rgba(30, 58, 138, 0.28);
+  color: #f1f5f9;
+}
+.markdown-body a {
+  color: #004ac6;
+  text-decoration: underline;
+  text-underline-offset: 2px;
+}
+.dark .markdown-body a {
+  color: #60a5fa;
+}
+.markdown-body strong {
+  font-weight: 600;
+  color: #0f172a;
+}
+.dark .markdown-body strong {
+  color: #ffffff;
+}
+.markdown-body :not(pre) > code {
+  font-family: var(--font-mono);
+  font-size: 0.84em;
+  padding: 0.14em 0.42em;
+  border-radius: 0.375rem;
+  background: #eef2ff;
+  color: #003ca3;
+}
+.dark .markdown-body :not(pre) > code {
+  background: rgba(59, 130, 246, 0.16);
+  color: #93c5fd;
+}
+
+/* =====================================================================
+   Three Typography Modes: Student, Bold, Normal
+   ===================================================================== */
+
+/* 1. Student Mode: Airy spacing, gentle highlighted headings & keywords */
+.markdown-body.typography-student {
+  font-size: 0.96875rem;
+  line-height: 1.82;
+}
+.markdown-body.typography-student h1,
+.markdown-body.typography-student h2,
+.markdown-body.typography-student h3 {
+  color: #004ac6;
+  margin-top: 1.35em;
+  margin-bottom: 0.55em;
+}
+.dark .markdown-body.typography-student h1,
+.dark .markdown-body.typography-student h2,
+.dark .markdown-body.typography-student h3 {
+  color: #7eb6ff;
+}
+.markdown-body.typography-student h3 {
+  display: inline-block;
+  padding: 0.22rem 0.65rem;
+  border-radius: 0.6rem;
+  background: #edf3ff;
+  border: 1px solid #d5e3ff;
+  font-size: 0.98rem;
+}
+.dark .markdown-body.typography-student h3 {
+  background: rgba(37, 99, 235, 0.16);
+  border-color: rgba(96, 165, 250, 0.28);
+}
+.markdown-body.typography-student strong {
+  font-weight: 600;
+  color: #003a9b;
+  background: rgba(219, 234, 254, 0.65);
+  padding: 0.03em 0.26em;
+  border-radius: 0.3rem;
+}
+.dark .markdown-body.typography-student strong {
+  color: #dbeafe;
+  background: rgba(37, 99, 235, 0.26);
+}
+.markdown-body.typography-student li {
+  margin-bottom: 0.48em;
+}
+
+/* 2. Bold Mode: Confident section titles & strong emphasized keywords (never bold all body text) */
+.markdown-body.typography-bold {
+  font-size: 0.95rem;
+  line-height: 1.68;
+}
+.markdown-body.typography-bold h1,
+.markdown-body.typography-bold h2,
+.markdown-body.typography-bold h3,
+.markdown-body.typography-bold h4 {
+  font-family: var(--font-sans);
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #0b1630;
+  padding-bottom: 0.28rem;
+  border-bottom: 1.5px solid #dbe4f6;
+}
+.dark .markdown-body.typography-bold h1,
+.dark .markdown-body.typography-bold h2,
+.dark .markdown-body.typography-bold h3,
+.dark .markdown-body.typography-bold h4 {
+  color: #ffffff;
+  border-bottom-color: rgba(148, 163, 184, 0.22);
+}
+.markdown-body.typography-bold h1 { font-size: 1.4rem; }
+.markdown-body.typography-bold h2 { font-size: 1.2rem; }
+.markdown-body.typography-bold h3 { font-size: 1.04rem; }
+.markdown-body.typography-bold strong {
+  font-weight: 700;
+  color: #004ac6;
+}
+.dark .markdown-body.typography-bold strong {
+  color: #93c5fd;
+}
+
+/* 3. Normal Mode: Balanced, natural editorial typography */
+.markdown-body.typography-normal {
+  font-size: 0.9375rem;
+  line-height: 1.68;
+}
+
+/* KaTeX mathematical equation typography & responsive overflow containment */
+.markdown-body .katex {
+  font-size: 1.04em;
+  color: inherit;
+  overflow-wrap: normal;
+  word-break: normal;
+}
+.markdown-body .katex-display {
+  display: block;
+  max-width: 100%;
+  margin: 0.9em 0;
+  padding: 0.95rem 1.1rem;
+  overflow-x: auto;
+  overflow-y: hidden;
+  -webkit-overflow-scrolling: touch;
+  border-radius: 0.85rem;
+  background: #f2f6ff;
+  border: 1px solid #d6e4ff;
+  text-align: center;
+}
+.dark .markdown-body .katex-display {
+  background: rgba(30, 58, 138, 0.14);
+  border-color: rgba(96, 165, 250, 0.22);
+}
+.markdown-body .katex-display > .katex {
+  font-size: 1.08em;
+}
+.markdown-body .katex .fbox,
+.markdown-body .katex .fcolorbox {
+  border-color: #004ac6;
+  border-radius: 0.35rem;
+  background: rgba(0, 74, 198, 0.06);
+}
+.dark .markdown-body .katex .fbox,
+.dark .markdown-body .katex .fcolorbox {
+  border-color: #60a5fa;
+  background: rgba(96, 165, 250, 0.1);
+}
+.markdown-body .katex .stretchy {
+  color: inherit;
+}
+
+/* Graceful fallback for malformed or streaming incomplete math */
+.markdown-body .math-fallback {
+  font-family: "Cambria Math", "STIX Two Math", Georgia, serif;
+  font-size: 1.02em;
+  padding: 0.05em 0.25em;
+  border-radius: 0.35rem;
+  background: rgba(0, 74, 198, 0.08);
+}
+.markdown-body .math-fallback-display {
+  display: block;
+  max-width: 100%;
+  margin: 0.9em 0;
+  padding: 0.75rem 1rem;
+  overflow-x: auto;
+  text-align: center;
+  border-radius: 0.75rem;
+  border: 1px solid rgba(0, 74, 198, 0.18);
+}
+
+@media (max-width: 1024px) {
+  .markdown-body .katex-display {
+    padding: 0.85rem 0.95rem;
+  }
+  .markdown-body .katex-display > .katex {
+    font-size: 1.02em;
+  }
+}
+
+@media (max-width: 640px) {
+  .markdown-body .katex-display {
+    padding: 0.7rem 0.75rem;
+    margin: 0.75em 0;
+  }
+  .markdown-body .katex-display > .katex {
+    font-size: 0.94em;
+  }
+  .markdown-body .katex {
+    font-size: 0.98em;
+  }
+}
+
+/* Transparency checkerboard for SVG canvas */
+.svg-grid-bg {
+  background-image:
+    linear-gradient(45deg, rgba(148, 163, 184, 0.09) 25%, transparent 25%),
+    linear-gradient(-45deg, rgba(148, 163, 184, 0.09) 25%, transparent 25%),
+    linear-gradient(45deg, transparent 75%, rgba(148, 163, 184, 0.09) 75%),
+    linear-gradient(-45deg, transparent 75%, rgba(148, 163, 184, 0.09) 75%);
+  background-size: 20px 20px;
+  background-position: 0 0, 0 10px, 10px -10px, -10px 0;
+}
+
+/* 3D Flashcard flip utilities */
+.perspective-1000 {
+  perspective: 1000px;
+}
+.preserve-3d {
+  transform-style: preserve-3d;
+}
+.backface-hidden {
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.rotate-y-180 {
+  transform: rotateY(180deg);
+}
+
+/* Crisp popover reveal */
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px) scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+.animate-pop-in {
+  animation: pop-in 160ms cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+/* Handwritten notebook font helpers */
+.font-handwriting {
+  font-family: "Patrick Hand", "Caveat", "Kalam", cursive;
+}
+.font-handwriting-hi {
+  font-family: "Kalam", "Patrick Hand", cursive;
+}
+
+/* Print-safe Question Paper output */
+@media print {
+  body * {
+    visibility: hidden !important;
+  }
+  .print-area,
+  .print-area * {
+    visibility: visible !important;
+  }
+  .print-area {
+    position: fixed !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: auto !important;
+    margin: 0 !important;
+    padding: 24px 32px !important;
+    background: #ffffff !important;
+    color: #000000 !important;
+    overflow: visible !important;
+    box-shadow: none !important;
+    border: none !important;
+    z-index: 999999 !important;
+  }
+  .no-print {
+    display: none !important;
+  }
+  html,
+  body {
+    background: #ffffff !important;
+    color: #000000 !important;
+  }
+}
+

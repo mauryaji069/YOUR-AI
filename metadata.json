@@ -1,0 +1,6 @@
+{
+  "name": "YOUR AI",
+  "description": "Your Intelligence. Your Assistant. Your Possibilities. An all-in-one AI assistant powered by Gemini with specialized solvers, multimodal file analysis, voice support, editable layered SVGs, and cloud-synced history.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

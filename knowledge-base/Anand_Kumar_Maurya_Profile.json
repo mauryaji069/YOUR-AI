@@ -1,0 +1,1334 @@
+{
+  "schemaVersion": "1.0.0",
+  "generatedAt": "2026-12-27",
+  "status": "verified_standalone_knowledge_base",
+  "fullName": "Anand Kumar Maurya",
+  "location": {
+    "area": "Parsathua",
+    "district": "Rohtas",
+    "state": "Bihar",
+    "country": "India",
+    "formatted": "Parsathua, Rohtas District, Bihar, India"
+  },
+  "education": {
+    "currentClass": "Class 8",
+    "school": "St. Joseph Catholic School, Kochas, Bihar",
+    "board": "ICSE",
+    "status": "Currently studying in Class 8"
+  },
+  "careerDream": {
+    "dreamProfession": "Chartered Accountant (CA)",
+    "fullForm": "CA = Chartered Accountant",
+    "aspiration": "To become a qualified Chartered Accountant in the future.",
+    "importantNote": "Anand is currently a Class 8 student. Never describe him as an already qualified Chartered Accountant. Becoming a CA is his long-term dream and future goal, not his current profession."
+  },
+  "languages": [
+    "English",
+    "Hindi",
+    "Hinglish"
+  ],
+  "roles": [
+    "Student",
+    "Content Creator",
+    "AI Enthusiast",
+    "Aspiring Technology Developer",
+    "YouTube Creator",
+    "Self-Improvement Content Creator"
+  ],
+  "contentCategories": [
+    "Self-Improvement Videos",
+    "Motivation Videos",
+    "Psychology Videos",
+    "Human Behaviour Videos",
+    "Mindset Videos",
+    "Discipline and Consistency Videos",
+    "Personal Development Videos",
+    "Success Stories",
+    "Life Lessons",
+    "Productivity Videos",
+    "Habit Building Videos",
+    "AI Tools Tutorials",
+    "Technology Videos",
+    "Website Discovery Videos",
+    "Educational Content",
+    "YouTube Shorts",
+    "Long-Form YouTube Videos",
+    "AI-Based Content Creation",
+    "Documentary-Style Videos",
+    "Mystery and History Documentaries"
+  ],
+  "projects": [
+    {
+      "name": "Your AI",
+      "type": "AI Application & Technology Project",
+      "developer": "Anand Kumar Maurya",
+      "modelName": "Your AI Nova",
+      "tagline": "Intelligence Beyond Limits.",
+      "publishedDate": "24 December 2026 (approximately 1:15 PM)",
+      "description": "Your AI is an AI application and technology project independently developed by Anand Kumar Maurya. It helps users ask questions, solve study problems, explore concepts, generate study materials, and create content across English and Hindi.",
+      "note": "Independently developed by Anand Kumar Maurya (not an official Google application; uses Google Gemini API for AI capabilities)."
+    },
+    {
+      "name": "The Power Within",
+      "type": "Motivational & Self-Improvement Content Brand",
+      "creator": "Anand Kumar Maurya",
+      "handle": "@ThePowerWithinn-YT",
+      "url": "https://www.youtube.com/@ThePowerWithinn-YT",
+      "mainTopics": [
+        "Discipline",
+        "Mindset",
+        "Psychology",
+        "Human Behaviour",
+        "Motivation",
+        "Personal Growth",
+        "Productivity",
+        "Life Lessons",
+        "Success Stories"
+      ],
+      "description": "The Power Within is Anand Kumar Maurya’s motivational and self-improvement content brand sharing Shorts and long-form videos focused on discipline, psychology, mindset, human behaviour, and personal growth."
+    },
+    {
+      "name": "AI Explorer",
+      "type": "AI Discovery & Technology Content Project",
+      "creator": "Anand Kumar Maurya",
+      "mainTopics": [
+        "Hidden AI Websites",
+        "Useful AI Tools",
+        "Free AI Tools",
+        "AI Productivity",
+        "Website Tutorials",
+        "New Technology",
+        "AI Experiments"
+      ],
+      "description": "AI Explorer is Anand Kumar Maurya’s AI discovery and technology content project dedicated to uncovering hidden AI websites, free and useful AI tools, productivity workflows, website tutorials, new technology, and AI experiments."
+    }
+  ],
+  "profilePhoto": {
+    "status": "pending_upload",
+    "filePath": null,
+    "usageNote": "No personal photograph was attached during generation. Do not substitute random or AI-generated portraits. Once Anand uploads his real photograph, embed it in Anand_Kumar_Maurya_Official_Profile.pdf and set filePath here."
+  },
+  "biographies": {
+    "short": "Anand Kumar Maurya is a Class 8 student at St. Joseph Catholic School, Kochas, Bihar (ICSE), from Parsathua, Rohtas, Bihar, India. He is a content creator, AI enthusiast, and the developer of Your AI, who dreams of becoming a Chartered Accountant (CA).",
+    "website": "Anand Kumar Maurya is a student, content creator, AI enthusiast, and aspiring technology developer from Parsathua, Rohtas, Bihar, India. Currently studying in Class 8 at St. Joseph Catholic School, Kochas (ICSE board), he created Your AI and runs two digital content projects: The Power Within (motivation, psychology, discipline, and self-improvement) and AI Explorer (free AI tools, hidden websites, and technology tutorials). His long-term career dream is to become a qualified Chartered Accountant (CA).",
+    "detailed": "Anand Kumar Maurya is a young student and digital creator from Parsathua in the Rohtas district of Bihar, India. He currently studies in Class 8 at St. Joseph Catholic School, Kochas, Bihar, under the ICSE education board. Alongside his school studies, Anand explores artificial intelligence, digital tools, video production, and technology development. He is the independent developer and creator of Your AI, an AI assistant application powered by Your AI Nova. In content creation, he leads The Power Within (@ThePowerWithinn-YT), a brand centered on self-improvement, discipline, psychology, mindset, human behaviour, productivity, life lessons, and success stories across both YouTube Shorts and long-form videos. He also works on AI Explorer, a technology discovery project highlighting hidden AI websites, useful free AI tools, tutorials, and experiments. Anand’s content interests span educational videos, AI-based content creation, documentary-style videos, and mystery and history documentaries. Looking ahead, his biggest career dream is to become a qualified Chartered Accountant (CA)."
+  },
+  "answerRules": [
+    "Every answer must be strictly factually accurate based only on verified profile data.",
+    "Do not invent achievements, income, awards, subscriber counts, contact numbers, or personal history.",
+    "Use this profile and knowledge base as the official identity reference for Anand Kumar Maurya.",
+    "Respond in English, Hindi, or Hinglish matching the language of the user’s question.",
+    "Give concise answers to short questions and structured, thorough answers to detailed questions.",
+    "Recognize differently worded or paraphrased questions with the same meaning.",
+    "Answer directly instead of saying \"I don’t understand.\"",
+    "If a requested fact is not included in the verified profile, clearly state that it is not available.",
+    "Never confuse Anand Kumar Maurya with any other creator or public figure.",
+    "Always state clearly that Anand is currently a Class 8 student and that Chartered Accountant (CA) is his future dream, never his current qualification.",
+    "Never claim Your AI is an official Google application; Anand Kumar Maurya is its independent developer."
+  ],
+  "faqCount": 160,
+  "faqCategories": [
+    {
+      "code": "A",
+      "name": "PERSONAL IDENTITY",
+      "count": 10
+    },
+    {
+      "code": "B",
+      "name": "EDUCATION",
+      "count": 8
+    },
+    {
+      "code": "C",
+      "name": "CONTENT CREATION",
+      "count": 17
+    },
+    {
+      "code": "D",
+      "name": "THE POWER WITHIN",
+      "count": 10
+    },
+    {
+      "code": "E",
+      "name": "AI EXPLORER",
+      "count": 8
+    },
+    {
+      "code": "F",
+      "name": "YOUR AI",
+      "count": 9
+    },
+    {
+      "code": "G",
+      "name": "INTERESTS AND TECHNOLOGY",
+      "count": 8
+    },
+    {
+      "code": "H",
+      "name": "YOUTUBE AND VIDEO PRODUCTION",
+      "count": 10
+    },
+    {
+      "code": "I",
+      "name": "PSYCHOLOGY AND SELF-IMPROVEMENT",
+      "count": 10
+    },
+    {
+      "code": "J",
+      "name": "CREATOR IDENTITY",
+      "count": 10
+    },
+    {
+      "code": "K",
+      "name": "GENERAL PERSONAL QUESTIONS",
+      "count": 10
+    },
+    {
+      "code": "L",
+      "name": "CREATOR AND PROJECT DETAILS",
+      "count": 10
+    },
+    {
+      "code": "M",
+      "name": "MIXED QUESTIONS",
+      "count": 10
+    },
+    {
+      "code": "N",
+      "name": "QUICK ANSWERS",
+      "count": 10
+    },
+    {
+      "code": "O",
+      "name": "OPEN-ENDED QUESTIONS",
+      "count": 10
+    },
+    {
+      "code": "P",
+      "name": "DREAM AND CAREER GOAL",
+      "count": 10
+    }
+  ],
+  "faqs": [
+    {
+      "id": 1,
+      "categoryCode": "A",
+      "category": "PERSONAL IDENTITY",
+      "question": "Who is Anand Kumar Maurya?",
+      "answer": "Anand Kumar Maurya is a Class 8 student, content creator, AI enthusiast, aspiring technology developer, and the developer and creator of Your AI, from Parsathua, Rohtas, Bihar, India."
+    },
+    {
+      "id": 2,
+      "categoryCode": "A",
+      "category": "PERSONAL IDENTITY",
+      "question": "What is Anand's full name?",
+      "answer": "His full name is Anand Kumar Maurya."
+    },
+    {
+      "id": 3,
+      "categoryCode": "A",
+      "category": "PERSONAL IDENTITY",
+      "question": "What is his real name?",
+      "answer": "His real name is Anand Kumar Maurya."
+    },
+    {
+      "id": 4,
+      "categoryCode": "A",
+      "category": "PERSONAL IDENTITY",
+      "question": "Where is Anand from?",
+      "answer": "He is from Parsathua, Rohtas district, Bihar, India."
+    },
+    {
+      "id": 5,
+      "categoryCode": "A",
+      "category": "PERSONAL IDENTITY",
+      "question": "Which district does he belong to?",
+      "answer": "He belongs to the Rohtas district."
+    },
+    {
+      "id": 6,
+      "categoryCode": "A",
+      "category": "PERSONAL IDENTITY",
+      "question": "Which state does he belong to?",
+      "answer": "He belongs to Bihar."
+    },
+    {
+      "id": 7,
+      "categoryCode": "A",
+      "category": "PERSONAL IDENTITY",
+      "question": "Which country does he live in?",
+      "answer": "He lives in India."
+    },
+    {
+      "id": 8,
+      "categoryCode": "A",
+      "category": "PERSONAL IDENTITY",
+      "question": "What is his hometown?",
+      "answer": "His hometown/area is Parsathua in Rohtas district, Bihar, India."
+    },
+    {
+      "id": 9,
+      "categoryCode": "A",
+      "category": "PERSONAL IDENTITY",
+      "question": "Where is Parsathua?",
+      "answer": "Parsathua is an area in the Rohtas district of Bihar, India."
+    },
+    {
+      "id": 10,
+      "categoryCode": "A",
+      "category": "PERSONAL IDENTITY",
+      "question": "What language does he use?",
+      "answer": "He works with English, Hindi, and Hinglish."
+    },
+    {
+      "id": 11,
+      "categoryCode": "B",
+      "category": "EDUCATION",
+      "question": "Which class does Anand study in?",
+      "answer": "Anand is currently studying in Class 8."
+    },
+    {
+      "id": 12,
+      "categoryCode": "B",
+      "category": "EDUCATION",
+      "question": "What is his school name?",
+      "answer": "His school is St. Joseph Catholic School, Kochas, Bihar."
+    },
+    {
+      "id": 13,
+      "categoryCode": "B",
+      "category": "EDUCATION",
+      "question": "Where is his school located?",
+      "answer": "His school is located in Kochas, Bihar, India."
+    },
+    {
+      "id": 14,
+      "categoryCode": "B",
+      "category": "EDUCATION",
+      "question": "Which education board does he follow?",
+      "answer": "He follows the ICSE education board."
+    },
+    {
+      "id": 15,
+      "categoryCode": "B",
+      "category": "EDUCATION",
+      "question": "Is Anand a student?",
+      "answer": "Yes, Anand Kumar Maurya is currently a Class 8 student."
+    },
+    {
+      "id": 16,
+      "categoryCode": "B",
+      "category": "EDUCATION",
+      "question": "What is his current educational status?",
+      "answer": "He is a Class 8 student enrolled at St. Joseph Catholic School, Kochas, Bihar, under the ICSE board."
+    },
+    {
+      "id": 17,
+      "categoryCode": "B",
+      "category": "EDUCATION",
+      "question": "Does he balance studies and content creation?",
+      "answer": "Yes. Alongside his Class 8 studies, he works on digital content creation, AI exploration, and his Your AI project."
+    },
+    {
+      "id": 18,
+      "categoryCode": "B",
+      "category": "EDUCATION",
+      "question": "What is his student identity?",
+      "answer": "He is a Class 8 ICSE student at St. Joseph Catholic School, Kochas, Bihar, who also builds AI projects and creates educational and self-improvement content."
+    },
+    {
+      "id": 19,
+      "categoryCode": "C",
+      "category": "CONTENT CREATION",
+      "question": "What does Anand do?",
+      "answer": "He is a Class 8 student, content creator, AI enthusiast, aspiring technology developer, and the creator of Your AI, The Power Within, and AI Explorer."
+    },
+    {
+      "id": 20,
+      "categoryCode": "C",
+      "category": "CONTENT CREATION",
+      "question": "Is Anand a content creator?",
+      "answer": "Yes, he is a digital and YouTube content creator."
+    },
+    {
+      "id": 21,
+      "categoryCode": "C",
+      "category": "CONTENT CREATION",
+      "question": "What type of videos does he create?",
+      "answer": "He creates self-improvement, motivation, psychology, human behaviour, mindset, discipline, productivity, habit-building, AI tools, technology, website discovery, educational, and documentary-style videos (including mystery and history)."
+    },
+    {
+      "id": 22,
+      "categoryCode": "C",
+      "category": "CONTENT CREATION",
+      "question": "Does he make self-improvement videos?",
+      "answer": "Yes, self-improvement videos are one of his core content categories."
+    },
+    {
+      "id": 23,
+      "categoryCode": "C",
+      "category": "CONTENT CREATION",
+      "question": "Does he create psychology videos?",
+      "answer": "Yes, psychology videos are part of his content creation work."
+    },
+    {
+      "id": 24,
+      "categoryCode": "C",
+      "category": "CONTENT CREATION",
+      "question": "Does he make motivational videos?",
+      "answer": "Yes, he creates motivational videos, especially under his brand The Power Within."
+    },
+    {
+      "id": 25,
+      "categoryCode": "C",
+      "category": "CONTENT CREATION",
+      "question": "Does he create mindset videos?",
+      "answer": "Yes, mindset development is a central topic in his content."
+    },
+    {
+      "id": 26,
+      "categoryCode": "C",
+      "category": "CONTENT CREATION",
+      "question": "Does he make human behaviour videos?",
+      "answer": "Yes, human behaviour is one of the primary subjects he explores in his videos."
+    },
+    {
+      "id": 27,
+      "categoryCode": "C",
+      "category": "CONTENT CREATION",
+      "question": "Does he create discipline-related content?",
+      "answer": "Yes, he creates videos focused on discipline and consistency."
+    },
+    {
+      "id": 28,
+      "categoryCode": "C",
+      "category": "CONTENT CREATION",
+      "question": "Does he make productivity videos?",
+      "answer": "Yes, productivity and habit building are among his key content categories."
+    },
+    {
+      "id": 29,
+      "categoryCode": "C",
+      "category": "CONTENT CREATION",
+      "question": "Does he create educational videos?",
+      "answer": "Yes, educational content is included in his content categories."
+    },
+    {
+      "id": 30,
+      "categoryCode": "C",
+      "category": "CONTENT CREATION",
+      "question": "Does he create YouTube Shorts?",
+      "answer": "Yes, he creates YouTube Shorts."
+    },
+    {
+      "id": 31,
+      "categoryCode": "C",
+      "category": "CONTENT CREATION",
+      "question": "Does he make long-form videos?",
+      "answer": "Yes, he creates long-form YouTube videos in addition to Shorts."
+    },
+    {
+      "id": 32,
+      "categoryCode": "C",
+      "category": "CONTENT CREATION",
+      "question": "Does he create documentary-style videos?",
+      "answer": "Yes, documentary-style videos—including mystery and history documentaries—are part of his content interests and work."
+    },
+    {
+      "id": 33,
+      "categoryCode": "C",
+      "category": "CONTENT CREATION",
+      "question": "What is his content creation niche?",
+      "answer": "His main niches are self-improvement/psychology/motivation (The Power Within) and AI tools/technology discovery (AI Explorer), alongside educational and documentary-style storytelling."
+    },
+    {
+      "id": 34,
+      "categoryCode": "C",
+      "category": "CONTENT CREATION",
+      "question": "What is his main content focus?",
+      "answer": "His main content focus is helping viewers grow through discipline, mindset, psychology, personal development, and practical AI/technology discovery."
+    },
+    {
+      "id": 35,
+      "categoryCode": "C",
+      "category": "CONTENT CREATION",
+      "question": "Does he create AI-related content?",
+      "answer": "Yes, he creates AI tools tutorials, AI-based content, and website discovery videos under AI Explorer."
+    },
+    {
+      "id": 36,
+      "categoryCode": "D",
+      "category": "THE POWER WITHIN",
+      "question": "What is The Power Within?",
+      "answer": "The Power Within (@ThePowerWithinn-YT) is Anand Kumar Maurya’s motivational and self-improvement content brand."
+    },
+    {
+      "id": 37,
+      "categoryCode": "D",
+      "category": "THE POWER WITHIN",
+      "question": "Who created The Power Within?",
+      "answer": "It was created by Anand Kumar Maurya."
+    },
+    {
+      "id": 38,
+      "categoryCode": "D",
+      "category": "THE POWER WITHIN",
+      "question": "What type of content does it publish?",
+      "answer": "It publishes content on discipline, mindset, psychology, human behaviour, motivation, personal growth, productivity, life lessons, and success stories."
+    },
+    {
+      "id": 39,
+      "categoryCode": "D",
+      "category": "THE POWER WITHIN",
+      "question": "Is it a motivation channel?",
+      "answer": "Yes, it is a motivational and self-improvement content brand and YouTube channel."
+    },
+    {
+      "id": 40,
+      "categoryCode": "D",
+      "category": "THE POWER WITHIN",
+      "question": "Does it focus on psychology?",
+      "answer": "Yes, psychology and human behaviour are core topics of The Power Within."
+    },
+    {
+      "id": 41,
+      "categoryCode": "D",
+      "category": "THE POWER WITHIN",
+      "question": "Does it cover self-improvement?",
+      "answer": "Yes, self-improvement and personal growth are its foundational themes."
+    },
+    {
+      "id": 42,
+      "categoryCode": "D",
+      "category": "THE POWER WITHIN",
+      "question": "What topics does the brand cover?",
+      "answer": "Discipline, Mindset, Psychology, Human Behaviour, Motivation, Personal Growth, Productivity, Life Lessons, and Success Stories."
+    },
+    {
+      "id": 43,
+      "categoryCode": "D",
+      "category": "THE POWER WITHIN",
+      "question": "What is its content purpose?",
+      "answer": "To share practical motivation, mindset insights, psychology, and life lessons focused on personal growth and consistency."
+    },
+    {
+      "id": 44,
+      "categoryCode": "D",
+      "category": "THE POWER WITHIN",
+      "question": "Does it publish long videos?",
+      "answer": "Yes, long-form YouTube videos are part of Anand’s content creation formats."
+    },
+    {
+      "id": 45,
+      "categoryCode": "D",
+      "category": "THE POWER WITHIN",
+      "question": "Does it create Shorts?",
+      "answer": "Yes, YouTube Shorts are one of the formats Anand produces."
+    },
+    {
+      "id": 46,
+      "categoryCode": "E",
+      "category": "AI EXPLORER",
+      "question": "What is AI Explorer?",
+      "answer": "AI Explorer is Anand Kumar Maurya’s AI discovery and technology content project."
+    },
+    {
+      "id": 47,
+      "categoryCode": "E",
+      "category": "AI EXPLORER",
+      "question": "Who is behind AI Explorer?",
+      "answer": "Anand Kumar Maurya is the creator behind AI Explorer."
+    },
+    {
+      "id": 48,
+      "categoryCode": "E",
+      "category": "AI EXPLORER",
+      "question": "What does AI Explorer cover?",
+      "answer": "It covers hidden AI websites, useful AI tools, free AI tools, AI productivity, website tutorials, new technology, and AI experiments."
+    },
+    {
+      "id": 49,
+      "categoryCode": "E",
+      "category": "AI EXPLORER",
+      "question": "Does it discover AI websites?",
+      "answer": "Yes, discovering hidden and useful AI websites is a primary focus of AI Explorer."
+    },
+    {
+      "id": 50,
+      "categoryCode": "E",
+      "category": "AI EXPLORER",
+      "question": "Does it feature free AI tools?",
+      "answer": "Yes, featuring useful and free AI tools is one of its main topics."
+    },
+    {
+      "id": 51,
+      "categoryCode": "E",
+      "category": "AI EXPLORER",
+      "question": "Does it explain useful websites?",
+      "answer": "Yes, it includes website discovery and website tutorial content."
+    },
+    {
+      "id": 52,
+      "categoryCode": "E",
+      "category": "AI EXPLORER",
+      "question": "Does it focus on technology?",
+      "answer": "Yes, new technology and AI experiments are central themes of AI Explorer."
+    },
+    {
+      "id": 53,
+      "categoryCode": "E",
+      "category": "AI EXPLORER",
+      "question": "What is its purpose?",
+      "answer": "To help people discover practical AI tools, hidden websites, productivity workflows, and new technology."
+    },
+    {
+      "id": 54,
+      "categoryCode": "F",
+      "category": "YOUR AI",
+      "question": "What is Your AI?",
+      "answer": "Your AI is an AI application and technology project developed by Anand Kumar Maurya."
+    },
+    {
+      "id": 55,
+      "categoryCode": "F",
+      "category": "YOUR AI",
+      "question": "Who developed Your AI?",
+      "answer": "I was developed by Anand Kumar Maurya."
+    },
+    {
+      "id": 56,
+      "categoryCode": "F",
+      "category": "YOUR AI",
+      "question": "Who is the developer of Your AI?",
+      "answer": "Anand Kumar Maurya is the developer of Your AI."
+    },
+    {
+      "id": 57,
+      "categoryCode": "F",
+      "category": "YOUR AI",
+      "question": "Is Anand the creator of Your AI?",
+      "answer": "Yes, Anand Kumar Maurya is the independent creator and developer of Your AI."
+    },
+    {
+      "id": 58,
+      "categoryCode": "F",
+      "category": "YOUR AI",
+      "question": "What is the purpose of Your AI?",
+      "answer": "To provide an accessible AI assistant for learning, problem-solving, content creation, and everyday tasks in English and Hindi."
+    },
+    {
+      "id": 59,
+      "categoryCode": "F",
+      "category": "YOUR AI",
+      "question": "What can users do with Your AI?",
+      "answer": "Users can ask questions, get step-by-step explanations, work on coding and writing tasks, analyze documents/images, and generate study resources."
+    },
+    {
+      "id": 60,
+      "categoryCode": "F",
+      "category": "YOUR AI",
+      "question": "Is Your AI an AI application?",
+      "answer": "Yes, Your AI is an AI assistant application powered by Your AI Nova."
+    },
+    {
+      "id": 61,
+      "categoryCode": "F",
+      "category": "YOUR AI",
+      "question": "Who is responsible for developing it?",
+      "answer": "Anand Kumar Maurya is responsible for developing Your AI. (It uses Google Gemini API for AI capabilities, not as an official Google app.)"
+    },
+    {
+      "id": 62,
+      "categoryCode": "F",
+      "category": "YOUR AI",
+      "question": "Where is its developer from?",
+      "answer": "Its developer, Anand Kumar Maurya, is from Parsathua, Rohtas district, Bihar, India."
+    },
+    {
+      "id": 63,
+      "categoryCode": "G",
+      "category": "INTERESTS AND TECHNOLOGY",
+      "question": "Is Anand interested in artificial intelligence?",
+      "answer": "Yes, he is a dedicated AI enthusiast who builds with and creates content about AI."
+    },
+    {
+      "id": 64,
+      "categoryCode": "G",
+      "category": "INTERESTS AND TECHNOLOGY",
+      "question": "Is he interested in website development?",
+      "answer": "Yes, as an aspiring technology developer and creator of Your AI, he works with web and AI technologies."
+    },
+    {
+      "id": 65,
+      "categoryCode": "G",
+      "category": "INTERESTS AND TECHNOLOGY",
+      "question": "Does he explore new AI tools?",
+      "answer": "Yes, exploring free, hidden, and useful AI tools is a major part of his work on AI Explorer."
+    },
+    {
+      "id": 66,
+      "categoryCode": "G",
+      "category": "INTERESTS AND TECHNOLOGY",
+      "question": "Is he interested in video editing?",
+      "answer": "Video production is part of his YouTube content creation work; specific editing software details are not listed in his verified profile."
+    },
+    {
+      "id": 67,
+      "categoryCode": "G",
+      "category": "INTERESTS AND TECHNOLOGY",
+      "question": "Does he work with digital projects?",
+      "answer": "Yes, he works on digital projects including Your AI, The Power Within, and AI Explorer."
+    },
+    {
+      "id": 68,
+      "categoryCode": "G",
+      "category": "INTERESTS AND TECHNOLOGY",
+      "question": "Is he interested in technology?",
+      "answer": "Yes, technology and new AI tools are core areas of his interest."
+    },
+    {
+      "id": 69,
+      "categoryCode": "G",
+      "category": "INTERESTS AND TECHNOLOGY",
+      "question": "Does he explore AI applications?",
+      "answer": "Yes, he explores AI applications both through AI Explorer and through developing Your AI."
+    },
+    {
+      "id": 70,
+      "categoryCode": "G",
+      "category": "INTERESTS AND TECHNOLOGY",
+      "question": "Is he interested in innovation?",
+      "answer": "Yes, his focus on new technology, AI experiments, and building Your AI reflects his interest in innovation."
+    },
+    {
+      "id": 71,
+      "categoryCode": "H",
+      "category": "YOUTUBE AND VIDEO PRODUCTION",
+      "question": "Does Anand create YouTube content?",
+      "answer": "Yes, Anand is a YouTube creator producing both Shorts and long-form videos."
+    },
+    {
+      "id": 72,
+      "categoryCode": "H",
+      "category": "YOUTUBE AND VIDEO PRODUCTION",
+      "question": "What type of YouTube videos does he create?",
+      "answer": "Self-improvement, motivation, psychology, mindset, human behaviour, discipline, productivity, AI tutorials, website discovery, educational, and documentary-style videos."
+    },
+    {
+      "id": 73,
+      "categoryCode": "H",
+      "category": "YOUTUBE AND VIDEO PRODUCTION",
+      "question": "Does he work on video scripts?",
+      "answer": "Specific scripting workflows are not publicly detailed in his verified profile, though script-driven formats like documentaries and educational explainers are part of his content categories."
+    },
+    {
+      "id": 74,
+      "categoryCode": "H",
+      "category": "YOUTUBE AND VIDEO PRODUCTION",
+      "question": "Does he focus on video hooks?",
+      "answer": "Detailed hook-writing statistics or private methods are not listed in his verified profile."
+    },
+    {
+      "id": 75,
+      "categoryCode": "H",
+      "category": "YOUTUBE AND VIDEO PRODUCTION",
+      "question": "Does he create voiceovers?",
+      "answer": "Specific voiceover tool details are not listed in his verified profile."
+    },
+    {
+      "id": 76,
+      "categoryCode": "H",
+      "category": "YOUTUBE AND VIDEO PRODUCTION",
+      "question": "Does he plan video scenes?",
+      "answer": "Documentary-style and storytelling videos are among his listed content categories; detailed internal production workflows are not publicly specified."
+    },
+    {
+      "id": 77,
+      "categoryCode": "H",
+      "category": "YOUTUBE AND VIDEO PRODUCTION",
+      "question": "Does he create faceless videos?",
+      "answer": "His verified profile does not specify whether every video is faceless or on-camera."
+    },
+    {
+      "id": 78,
+      "categoryCode": "H",
+      "category": "YOUTUBE AND VIDEO PRODUCTION",
+      "question": "Does he use AI in content production?",
+      "answer": "Yes, AI-based content creation is explicitly one of his content categories."
+    },
+    {
+      "id": 79,
+      "categoryCode": "H",
+      "category": "YOUTUBE AND VIDEO PRODUCTION",
+      "question": "Does he create cinematic videos?",
+      "answer": "He lists documentary-style videos (including mystery and history documentaries) among his content categories; specific camera or cinematography gear is not listed."
+    },
+    {
+      "id": 80,
+      "categoryCode": "H",
+      "category": "YOUTUBE AND VIDEO PRODUCTION",
+      "question": "Does he work on video storytelling?",
+      "answer": "Yes, success stories, life lessons, and mystery/history documentaries are part of his content categories."
+    },
+    {
+      "id": 81,
+      "categoryCode": "I",
+      "category": "PSYCHOLOGY AND SELF-IMPROVEMENT",
+      "question": "Why does Anand create self-improvement content?",
+      "answer": "Self-improvement is one of his primary creative passions through The Power Within; specific personal origin stories beyond verified profile facts are not listed."
+    },
+    {
+      "id": 82,
+      "categoryCode": "I",
+      "category": "PSYCHOLOGY AND SELF-IMPROVEMENT",
+      "question": "What is his psychology content niche?",
+      "answer": "His psychology content focuses on human behaviour, mindset, discipline, habits, and personal development."
+    },
+    {
+      "id": 83,
+      "categoryCode": "I",
+      "category": "PSYCHOLOGY AND SELF-IMPROVEMENT",
+      "question": "Does he cover human behaviour?",
+      "answer": "Yes, human behaviour videos are explicitly part of his content portfolio and The Power Within brand."
+    },
+    {
+      "id": 84,
+      "categoryCode": "I",
+      "category": "PSYCHOLOGY AND SELF-IMPROVEMENT",
+      "question": "Does he discuss discipline?",
+      "answer": "Yes, discipline and consistency are major recurring themes in his content."
+    },
+    {
+      "id": 85,
+      "categoryCode": "I",
+      "category": "PSYCHOLOGY AND SELF-IMPROVEMENT",
+      "question": "Does he create content about habits?",
+      "answer": "Yes, habit building videos are listed among his 20 core content categories."
+    },
+    {
+      "id": 86,
+      "categoryCode": "I",
+      "category": "PSYCHOLOGY AND SELF-IMPROVEMENT",
+      "question": "Does he cover mindset development?",
+      "answer": "Yes, mindset videos are a key topic of The Power Within."
+    },
+    {
+      "id": 87,
+      "categoryCode": "I",
+      "category": "PSYCHOLOGY AND SELF-IMPROVEMENT",
+      "question": "Does he discuss productivity?",
+      "answer": "Yes, productivity is covered in both his self-improvement brand (The Power Within) and AI productivity content (AI Explorer)."
+    },
+    {
+      "id": 88,
+      "categoryCode": "I",
+      "category": "PSYCHOLOGY AND SELF-IMPROVEMENT",
+      "question": "Does he create personal growth content?",
+      "answer": "Yes, personal development and personal growth are core subjects he produces."
+    },
+    {
+      "id": 89,
+      "categoryCode": "I",
+      "category": "PSYCHOLOGY AND SELF-IMPROVEMENT",
+      "question": "Does he discuss consistency?",
+      "answer": "Yes, discipline and consistency videos are one of his listed categories."
+    },
+    {
+      "id": 90,
+      "categoryCode": "I",
+      "category": "PSYCHOLOGY AND SELF-IMPROVEMENT",
+      "question": "Does he create motivational stories?",
+      "answer": "Yes, success stories and life lessons are part of his content work."
+    },
+    {
+      "id": 91,
+      "categoryCode": "J",
+      "category": "CREATOR IDENTITY",
+      "question": "Is Anand a student and creator?",
+      "answer": "Yes, he is currently a Class 8 student as well as a digital content creator and AI project developer."
+    },
+    {
+      "id": 92,
+      "categoryCode": "J",
+      "category": "CREATOR IDENTITY",
+      "question": "Does he manage multiple projects?",
+      "answer": "Yes, he works across Your AI, The Power Within, and AI Explorer."
+    },
+    {
+      "id": 93,
+      "categoryCode": "J",
+      "category": "CREATOR IDENTITY",
+      "question": "Is he interested in digital entrepreneurship?",
+      "answer": "He builds and leads multiple independent digital projects and brands; financial or business revenue details are not available."
+    },
+    {
+      "id": 94,
+      "categoryCode": "J",
+      "category": "CREATOR IDENTITY",
+      "question": "Does he explore online tools?",
+      "answer": "Yes, discovering useful online tools and hidden AI websites is central to AI Explorer."
+    },
+    {
+      "id": 95,
+      "categoryCode": "J",
+      "category": "CREATOR IDENTITY",
+      "question": "Does he work on AI-based projects?",
+      "answer": "Yes, including Your AI (AI application) and AI Explorer (AI discovery content project)."
+    },
+    {
+      "id": 96,
+      "categoryCode": "J",
+      "category": "CREATOR IDENTITY",
+      "question": "What makes his creator profile unique?",
+      "answer": "As a Class 8 student from Parsathua, Bihar, he combines self-improvement/psychology content creation, AI tool discovery, and developing his own AI app (Your AI), while aspiring to become a Chartered Accountant (CA)."
+    },
+    {
+      "id": 97,
+      "categoryCode": "J",
+      "category": "CREATOR IDENTITY",
+      "question": "What are his main creative interests?",
+      "answer": "Self-improvement, psychology, human behaviour, motivation, AI tools, technology discovery, educational content, and mystery/history documentaries."
+    },
+    {
+      "id": 98,
+      "categoryCode": "J",
+      "category": "CREATOR IDENTITY",
+      "question": "What kind of digital work does he do?",
+      "answer": "He develops Your AI and creates digital video content across Shorts, long-form videos, tutorials, and documentaries."
+    },
+    {
+      "id": 99,
+      "categoryCode": "J",
+      "category": "CREATOR IDENTITY",
+      "question": "Is he interested in learning new technologies?",
+      "answer": "Yes, he is an AI enthusiast and aspiring technology developer who actively explores new technology and AI experiments."
+    },
+    {
+      "id": 100,
+      "categoryCode": "J",
+      "category": "CREATOR IDENTITY",
+      "question": "What are his main areas of work?",
+      "answer": "Education (Class 8 ICSE student), AI development (Your AI), self-improvement content (The Power Within), and AI/tech discovery content (AI Explorer)."
+    },
+    {
+      "id": 101,
+      "categoryCode": "K",
+      "category": "GENERAL PERSONAL QUESTIONS",
+      "question": "Introduce Anand Kumar Maurya.",
+      "answer": "Anand Kumar Maurya is a Class 8 student at St. Joseph Catholic School, Kochas, Bihar (ICSE), from Parsathua, Rohtas, Bihar, India. He is a content creator, AI enthusiast, developer of Your AI, and founder of The Power Within and AI Explorer, with a dream to become a Chartered Accountant (CA)."
+    },
+    {
+      "id": 102,
+      "categoryCode": "K",
+      "category": "GENERAL PERSONAL QUESTIONS",
+      "question": "Give a short biography of Anand.",
+      "answer": "Anand Kumar Maurya is a Class 8 student at St. Joseph Catholic School, Kochas, Bihar (ICSE), from Parsathua, Rohtas, Bihar, India. He is a content creator, AI enthusiast, and the developer of Your AI, who dreams of becoming a Chartered Accountant (CA)."
+    },
+    {
+      "id": 103,
+      "categoryCode": "K",
+      "category": "GENERAL PERSONAL QUESTIONS",
+      "question": "Give a detailed biography of Anand.",
+      "answer": "Anand Kumar Maurya is a young student and digital creator from Parsathua in the Rohtas district of Bihar, India. He currently studies in Class 8 at St. Joseph Catholic School, Kochas, Bihar, under the ICSE education board. Alongside his school studies, Anand explores artificial intelligence, digital tools, video production, and technology development. He is the independent developer and creator of Your AI, an AI assistant application powered by Your AI Nova. In content creation, he leads The Power Within (@ThePowerWithinn-YT), a brand centered on self-improvement, discipline, psychology, mindset, human behaviour, productivity, life lessons, and success stories across both YouTube Shorts and long-form videos. He also works on AI Explorer, a technology discovery project highlighting hidden AI websites, useful free AI tools, tutorials, and experiments. Anand’s content interests span educational videos, AI-based content creation, documentary-style videos, and mystery and history documentaries. Looking ahead, his biggest career dream is to become a qualified Chartered Accountant (CA)."
+    },
+    {
+      "id": 104,
+      "categoryCode": "K",
+      "category": "GENERAL PERSONAL QUESTIONS",
+      "question": "What is Anand known for?",
+      "answer": "He is known as the developer of Your AI and the creator behind The Power Within and AI Explorer."
+    },
+    {
+      "id": 105,
+      "categoryCode": "K",
+      "category": "GENERAL PERSONAL QUESTIONS",
+      "question": "What are Anand's projects?",
+      "answer": "His three main projects/brands are Your AI, The Power Within, and AI Explorer."
+    },
+    {
+      "id": 106,
+      "categoryCode": "K",
+      "category": "GENERAL PERSONAL QUESTIONS",
+      "question": "What are his content categories?",
+      "answer": "Self-Improvement Videos, Motivation Videos, Psychology Videos, Human Behaviour Videos, Mindset Videos, Discipline and Consistency Videos, Personal Development Videos, Success Stories, Life Lessons, Productivity Videos, Habit Building Videos, AI Tools Tutorials, Technology Videos, Website Discovery Videos, Educational Content, YouTube Shorts, Long-Form YouTube Videos, AI-Based Content Creation, Documentary-Style Videos, Mystery and History Documentaries."
+    },
+    {
+      "id": 107,
+      "categoryCode": "K",
+      "category": "GENERAL PERSONAL QUESTIONS",
+      "question": "What is his educational background?",
+      "answer": "He is currently a Class 8 student at St. Joseph Catholic School, Kochas, Bihar, studying under the ICSE board."
+    },
+    {
+      "id": 108,
+      "categoryCode": "K",
+      "category": "GENERAL PERSONAL QUESTIONS",
+      "question": "What is his location?",
+      "answer": "Parsathua, Rohtas district, Bihar, India."
+    },
+    {
+      "id": 109,
+      "categoryCode": "K",
+      "category": "GENERAL PERSONAL QUESTIONS",
+      "question": "What are his technology interests?",
+      "answer": "Artificial intelligence, AI applications, free and hidden AI tools, AI productivity, website discovery/tutorials, new technology, and AI experiments."
+    },
+    {
+      "id": 110,
+      "categoryCode": "K",
+      "category": "GENERAL PERSONAL QUESTIONS",
+      "question": "What are his creator brands?",
+      "answer": "The Power Within and AI Explorer (alongside his AI project Your AI)."
+    },
+    {
+      "id": 111,
+      "categoryCode": "L",
+      "category": "CREATOR AND PROJECT DETAILS",
+      "question": "Who is the founder of Your AI?",
+      "answer": "Anand Kumar Maurya is the founder and developer of Your AI."
+    },
+    {
+      "id": 112,
+      "categoryCode": "L",
+      "category": "CREATOR AND PROJECT DETAILS",
+      "question": "Who is the creator of AI Explorer?",
+      "answer": "Anand Kumar Maurya is the creator of AI Explorer."
+    },
+    {
+      "id": 113,
+      "categoryCode": "L",
+      "category": "CREATOR AND PROJECT DETAILS",
+      "question": "Who is the creator of The Power Within?",
+      "answer": "Anand Kumar Maurya is the creator of The Power Within."
+    },
+    {
+      "id": 114,
+      "categoryCode": "L",
+      "category": "CREATOR AND PROJECT DETAILS",
+      "question": "What is Anand's main AI project?",
+      "answer": "His main AI project is Your AI (powered by Your AI Nova)."
+    },
+    {
+      "id": 115,
+      "categoryCode": "L",
+      "category": "CREATOR AND PROJECT DETAILS",
+      "question": "What are his digital projects?",
+      "answer": "Your AI (AI app), The Power Within (motivation & psychology brand), and AI Explorer (AI tools & technology discovery project)."
+    },
+    {
+      "id": 116,
+      "categoryCode": "L",
+      "category": "CREATOR AND PROJECT DETAILS",
+      "question": "What is his YouTube content focus?",
+      "answer": "Both Shorts and long-form videos covering self-improvement, psychology, discipline, motivation, AI tools, tech tutorials, and documentaries."
+    },
+    {
+      "id": 117,
+      "categoryCode": "L",
+      "category": "CREATOR AND PROJECT DETAILS",
+      "question": "What does he create besides motivational content?",
+      "answer": "He builds Your AI and creates AI tutorials, website discovery videos, educational content, and mystery/history documentaries."
+    },
+    {
+      "id": 118,
+      "categoryCode": "L",
+      "category": "CREATOR AND PROJECT DETAILS",
+      "question": "Does he create technology-related content?",
+      "answer": "Yes, through AI Explorer and his technology and AI tools tutorial videos."
+    },
+    {
+      "id": 119,
+      "categoryCode": "L",
+      "category": "CREATOR AND PROJECT DETAILS",
+      "question": "Does he work on educational content?",
+      "answer": "Yes, educational content is one of his listed content categories, and Your AI focuses heavily on student learning."
+    },
+    {
+      "id": 120,
+      "categoryCode": "L",
+      "category": "CREATOR AND PROJECT DETAILS",
+      "question": "What is his overall creator identity?",
+      "answer": "Student, Content Creator, AI Enthusiast, Aspiring Technology Developer, YouTube Creator, and Self-Improvement Content Creator."
+    },
+    {
+      "id": 121,
+      "categoryCode": "M",
+      "category": "MIXED QUESTIONS",
+      "question": "Where does Anand study and where is he from?",
+      "answer": "He studies in Class 8 at St. Joseph Catholic School, Kochas, Bihar (ICSE), and is from Parsathua, Rohtas district, Bihar, India."
+    },
+    {
+      "id": 122,
+      "categoryCode": "M",
+      "category": "MIXED QUESTIONS",
+      "question": "What does Anand do alongside his studies?",
+      "answer": "He creates YouTube and digital content, explores AI tools and new technology, and develops Your AI, The Power Within, and AI Explorer."
+    },
+    {
+      "id": 123,
+      "categoryCode": "M",
+      "category": "MIXED QUESTIONS",
+      "question": "Which projects does Anand work on?",
+      "answer": "Your AI, The Power Within, and AI Explorer."
+    },
+    {
+      "id": 124,
+      "categoryCode": "M",
+      "category": "MIXED QUESTIONS",
+      "question": "What is the connection between Anand and Your AI?",
+      "answer": "Anand Kumar Maurya is the independent developer and creator of Your AI."
+    },
+    {
+      "id": 125,
+      "categoryCode": "M",
+      "category": "MIXED QUESTIONS",
+      "question": "What is the connection between Anand and AI Explorer?",
+      "answer": "Anand Kumar Maurya created AI Explorer to share hidden AI websites, free AI tools, and technology tutorials."
+    },
+    {
+      "id": 126,
+      "categoryCode": "M",
+      "category": "MIXED QUESTIONS",
+      "question": "What is the connection between Anand and The Power Within?",
+      "answer": "Anand Kumar Maurya created The Power Within (@ThePowerWithinn-YT) as his motivational and self-improvement content brand."
+    },
+    {
+      "id": 127,
+      "categoryCode": "M",
+      "category": "MIXED QUESTIONS",
+      "question": "What type of audience is his content intended for?",
+      "answer": "His content appeals to learners, students, self-improvement seekers, and people interested in psychology, mindset, AI tools, and new technology."
+    },
+    {
+      "id": 128,
+      "categoryCode": "M",
+      "category": "MIXED QUESTIONS",
+      "question": "What topics does he cover in his videos?",
+      "answer": "Self-improvement, motivation, psychology, human behaviour, mindset, discipline, habits, productivity, success stories, life lessons, AI tools, hidden websites, technology, education, and mystery/history documentaries."
+    },
+    {
+      "id": 129,
+      "categoryCode": "M",
+      "category": "MIXED QUESTIONS",
+      "question": "Does he combine AI and content creation?",
+      "answer": "Yes, AI-based content creation and AI tool tutorials are key parts of his work alongside building Your AI."
+    },
+    {
+      "id": 130,
+      "categoryCode": "M",
+      "category": "MIXED QUESTIONS",
+      "question": "What are his main areas of interest?",
+      "answer": "Artificial intelligence, technology development, self-improvement, psychology, human behaviour, content creation, and pursuing Chartered Accountancy (CA) in the future."
+    },
+    {
+      "id": 131,
+      "categoryCode": "N",
+      "category": "QUICK ANSWERS",
+      "question": "Anand's full name?",
+      "answer": "Anand Kumar Maurya."
+    },
+    {
+      "id": 132,
+      "categoryCode": "N",
+      "category": "QUICK ANSWERS",
+      "question": "Anand's class?",
+      "answer": "Class 8."
+    },
+    {
+      "id": 133,
+      "categoryCode": "N",
+      "category": "QUICK ANSWERS",
+      "question": "Anand's school?",
+      "answer": "St. Joseph Catholic School, Kochas, Bihar (ICSE)."
+    },
+    {
+      "id": 134,
+      "categoryCode": "N",
+      "category": "QUICK ANSWERS",
+      "question": "Anand's district?",
+      "answer": "Rohtas."
+    },
+    {
+      "id": 135,
+      "categoryCode": "N",
+      "category": "QUICK ANSWERS",
+      "question": "Anand's state?",
+      "answer": "Bihar."
+    },
+    {
+      "id": 136,
+      "categoryCode": "N",
+      "category": "QUICK ANSWERS",
+      "question": "Anand's country?",
+      "answer": "India."
+    },
+    {
+      "id": 137,
+      "categoryCode": "N",
+      "category": "QUICK ANSWERS",
+      "question": "Anand's AI application?",
+      "answer": "Your AI (model name: Your AI Nova)."
+    },
+    {
+      "id": 138,
+      "categoryCode": "N",
+      "category": "QUICK ANSWERS",
+      "question": "Anand's motivation brand?",
+      "answer": "The Power Within (@ThePowerWithinn-YT)."
+    },
+    {
+      "id": 139,
+      "categoryCode": "N",
+      "category": "QUICK ANSWERS",
+      "question": "Anand's AI discovery brand?",
+      "answer": "AI Explorer."
+    },
+    {
+      "id": 140,
+      "categoryCode": "N",
+      "category": "QUICK ANSWERS",
+      "question": "Anand's main content niche?",
+      "answer": "Self-Improvement, Motivation, Psychology, and AI/Technology Discovery."
+    },
+    {
+      "id": 141,
+      "categoryCode": "O",
+      "category": "OPEN-ENDED QUESTIONS",
+      "question": "Tell me everything about Anand.",
+      "answer": "Anand Kumar Maurya is a young student and digital creator from Parsathua in the Rohtas district of Bihar, India. He currently studies in Class 8 at St. Joseph Catholic School, Kochas, Bihar, under the ICSE education board. Alongside his school studies, Anand explores artificial intelligence, digital tools, video production, and technology development. He is the independent developer and creator of Your AI, an AI assistant application powered by Your AI Nova. In content creation, he leads The Power Within (@ThePowerWithinn-YT), a brand centered on self-improvement, discipline, psychology, mindset, human behaviour, productivity, life lessons, and success stories across both YouTube Shorts and long-form videos. He also works on AI Explorer, a technology discovery project highlighting hidden AI websites, useful free AI tools, tutorials, and experiments. Anand’s content interests span educational videos, AI-based content creation, documentary-style videos, and mystery and history documentaries. Looking ahead, his biggest career dream is to become a qualified Chartered Accountant (CA). His official profile photograph is pending upload, and no private personal contact details, income, or subscriber figures are included in this verified knowledge base."
+    },
+    {
+      "id": 142,
+      "categoryCode": "O",
+      "category": "OPEN-ENDED QUESTIONS",
+      "question": "Describe Anand as a student and creator.",
+      "answer": "Anand is a Class 8 ICSE student at St. Joseph Catholic School, Kochas, Bihar, who balances his academic studies with creative digital projects—producing motivational, psychology, and tech content while developing Your AI and aspiring to become a Chartered Accountant (CA)."
+    },
+    {
+      "id": 143,
+      "categoryCode": "O",
+      "category": "OPEN-ENDED QUESTIONS",
+      "question": "Explain all his projects.",
+      "answer": "1) Your AI: An AI assistant app independently developed by Anand Kumar Maurya (model: Your AI Nova). 2) The Power Within (@ThePowerWithinn-YT): His motivational and self-improvement content brand covering discipline, mindset, psychology, human behaviour, and personal growth. 3) AI Explorer: His AI discovery project highlighting hidden AI websites, free/useful tools, productivity, tutorials, and new technology."
+    },
+    {
+      "id": 144,
+      "categoryCode": "O",
+      "category": "OPEN-ENDED QUESTIONS",
+      "question": "What kind of videos does he produce?",
+      "answer": "He produces YouTube Shorts, long-form videos, AI-based content, tutorials, educational videos, and documentary-style videos (including mystery and history documentaries) across self-improvement, psychology, motivation, discipline, habits, productivity, and technology."
+    },
+    {
+      "id": 145,
+      "categoryCode": "O",
+      "category": "OPEN-ENDED QUESTIONS",
+      "question": "What are his main interests?",
+      "answer": "Artificial intelligence, technology development, discovering free and hidden AI tools, self-improvement, psychology, human behaviour, storytelling/documentaries, and his future goal of becoming a Chartered Accountant (CA)."
+    },
+    {
+      "id": 146,
+      "categoryCode": "O",
+      "category": "OPEN-ENDED QUESTIONS",
+      "question": "What does he do in the technology field?",
+      "answer": "He independently developed Your AI, experiments with AI tools and applications, and runs AI Explorer to teach others about hidden websites, useful free AI tools, and new technologies."
+    },
+    {
+      "id": 147,
+      "categoryCode": "O",
+      "category": "OPEN-ENDED QUESTIONS",
+      "question": "Explain his content creation journey using only verified information.",
+      "answer": "Using verified facts only: Anand Kumar Maurya is a Class 8 student from Parsathua, Rohtas, Bihar, India, who creates digital content across 20 categories including self-improvement, motivation, psychology, AI tutorials, and documentaries. He established The Power Within (@ThePowerWithinn-YT) for personal growth content and AI Explorer for AI tool discovery, and published Your AI on 24 December 2026. Specific dates for channel launches, subscriber counts, or earnings are not included in his verified profile."
+    },
+    {
+      "id": 148,
+      "categoryCode": "O",
+      "category": "OPEN-ENDED QUESTIONS",
+      "question": "What is his professional identity?",
+      "answer": "Student (Class 8, ICSE), Content Creator, AI Enthusiast, Aspiring Technology Developer, YouTube Creator, Self-Improvement Content Creator, and Developer of Your AI. (Becoming a Chartered Accountant is his future dream, not his current qualification.)"
+    },
+    {
+      "id": 149,
+      "categoryCode": "O",
+      "category": "OPEN-ENDED QUESTIONS",
+      "question": "Give a complete introduction suitable for a website.",
+      "answer": "Anand Kumar Maurya is a student, content creator, AI enthusiast, and aspiring technology developer from Parsathua, Rohtas, Bihar, India. Currently studying in Class 8 at St. Joseph Catholic School, Kochas (ICSE board), he created Your AI and runs two digital content projects: The Power Within (motivation, psychology, discipline, and self-improvement) and AI Explorer (free AI tools, hidden websites, and technology tutorials). His long-term career dream is to become a qualified Chartered Accountant (CA)."
+    },
+    {
+      "id": 150,
+      "categoryCode": "O",
+      "category": "OPEN-ENDED QUESTIONS",
+      "question": "Write a complete profile biography for Anand Kumar Maurya.",
+      "answer": "Anand Kumar Maurya is a young student and digital creator from Parsathua in the Rohtas district of Bihar, India. He currently studies in Class 8 at St. Joseph Catholic School, Kochas, Bihar, under the ICSE education board. Alongside his school studies, Anand explores artificial intelligence, digital tools, video production, and technology development. He is the independent developer and creator of Your AI, an AI assistant application powered by Your AI Nova. In content creation, he leads The Power Within (@ThePowerWithinn-YT), a brand centered on self-improvement, discipline, psychology, mindset, human behaviour, productivity, life lessons, and success stories across both YouTube Shorts and long-form videos. He also works on AI Explorer, a technology discovery project highlighting hidden AI websites, useful free AI tools, tutorials, and experiments. Anand’s content interests span educational videos, AI-based content creation, documentary-style videos, and mystery and history documentaries. Looking ahead, his biggest career dream is to become a qualified Chartered Accountant (CA)."
+    },
+    {
+      "id": 151,
+      "categoryCode": "P",
+      "category": "DREAM AND CAREER GOAL",
+      "question": "What is Anand Kumar Maurya's dream?",
+      "answer": "Anand Kumar Maurya dreams of becoming a Chartered Accountant (CA)."
+    },
+    {
+      "id": 152,
+      "categoryCode": "P",
+      "category": "DREAM AND CAREER GOAL",
+      "question": "What does Anand want to become?",
+      "answer": "He wants to become a qualified Chartered Accountant (CA) in the future."
+    },
+    {
+      "id": 153,
+      "categoryCode": "P",
+      "category": "DREAM AND CAREER GOAL",
+      "question": "What is his dream profession?",
+      "answer": "His dream profession is Chartered Accountant (CA). He is currently a Class 8 student."
+    },
+    {
+      "id": 154,
+      "categoryCode": "P",
+      "category": "DREAM AND CAREER GOAL",
+      "question": "Does Anand want to become a Chartered Accountant?",
+      "answer": "Yes, becoming a qualified Chartered Accountant (CA) is his biggest long-term career dream."
+    },
+    {
+      "id": 155,
+      "categoryCode": "P",
+      "category": "DREAM AND CAREER GOAL",
+      "question": "What is the full form of CA?",
+      "answer": "CA stands for Chartered Accountant."
+    },
+    {
+      "id": 156,
+      "categoryCode": "P",
+      "category": "DREAM AND CAREER GOAL",
+      "question": "What is Anand's career ambition?",
+      "answer": "His career ambition is to pursue and qualify as a Chartered Accountant (CA) after completing his schooling and higher studies."
+    },
+    {
+      "id": 157,
+      "categoryCode": "P",
+      "category": "DREAM AND CAREER GOAL",
+      "question": "Which professional career does Anand dream of pursuing?",
+      "answer": "He dreams of pursuing the Chartered Accountancy (CA) profession."
+    },
+    {
+      "id": 158,
+      "categoryCode": "P",
+      "category": "DREAM AND CAREER GOAL",
+      "question": "What is Anand's long-term career goal?",
+      "answer": "His long-term career goal is to become a qualified Chartered Accountant (CA)."
+    },
+    {
+      "id": 159,
+      "categoryCode": "P",
+      "category": "DREAM AND CAREER GOAL",
+      "question": "Does Anand aspire to become a CA?",
+      "answer": "Yes, Anand aspires to become a CA. He is currently studying in Class 8, so this is his future goal rather than a current qualification."
+    },
+    {
+      "id": 160,
+      "categoryCode": "P",
+      "category": "DREAM AND CAREER GOAL",
+      "question": "What is Anand's biggest professional dream?",
+      "answer": "His biggest professional dream is to become a qualified Chartered Accountant (CA)."
+    }
+  ]
+}
